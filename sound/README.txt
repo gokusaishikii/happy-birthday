@@ -2,7 +2,7 @@
 ==============
 
 音效和音乐都是 Epidemic Sound 的原版：2026-12-26 用你的账号（Creator 订阅）下载，只剪掉了开头的静音、调好了音量。
-写字声例外：那是自己合成的。朗读的女声是 Epidemic Sound 的 AI 配音（声音 “Erica”），也是用你的账号生成的。
+例外：写字声、喂小动物、吹蜡烛、拆礼物、动物合唱和回信的声音都是自己合成的，没有版权问题。朗读的女声是 Epidemic Sound 的 AI 配音（声音 “Erica”），也是用你的账号生成的。
 请把它们只用在这张贺卡里，不要单独转发这些文件。
 如果要把贺卡放到网上，请在订阅有效时发布：Epidemic Sound 规定，订阅期间发布的内容以后取消订阅也可以继续用。
 AI 配音能不能用在网页贺卡里，官方说明里没有写清楚：发布之前请先问一下 Epidemic Sound 的客服。
@@ -17,6 +17,8 @@ AI 配音能不能用在网页贺卡里，官方说明里没有写清楚：发�
 小提醒
 - 开头有静音的话，点击以后会觉得慢半拍：先把它剪掉。
 - 两首音乐的文件本身已经调轻（iPhone 不让网页调音量）。买来的音乐一般响得多，要先调轻大约 7 分贝。
+- 动物合唱的嘴型和跳动的字母是跟着 choir.mp3 的节奏走的：换成别的录音，嘴型就对不上了。
+- munch.mp3 要短（大约 0.3 秒），一份甜点会连着响三次；slurp.mp3 大约 1.2 秒，和喝奶昔的动画一样长。
 - 音效的音量在源代码 src/lib/sound.ts 的 VOLUME 里，每个声音有一个 0 到 1 的数字（改完要重新打包）。
 
 对照表
@@ -34,7 +36,7 @@ bgm-memories.mp3
         https://www.epidemicsound.com/music/tracks/5b1fefe1-0b4a-4aaa-8977-895663130bed/
 
 balloon-hover.mp3 和 balloon-hover-2.mp3
-  用途：鼠标移到气球上（你给的两个都用了，不同的气球轮流）
+  用途：鼠标移到气球上（你给的两个都用了，不同的气球轮流）；结尾的派对帽落到动物头上
   原版：Rubber, Impact, Balloon, Hit, Short, Deep
         https://www.epidemicsound.com/sound-effects/tracks/b5181a89-b87f-47d0-a67a-548416c5931e/
   第二个：Rubber, Handle, Impact, Balloon, Inflated, Catch In Hands
@@ -53,7 +55,7 @@ fireworks.mp3
         https://www.epidemicsound.com/sound-effects/tracks/9682bfc1-feb6-448d-8691-af025e995664/
 
 slide.mp3
-  用途：横向滑动转场
+  用途：横向滑动转场；兑换券放回礼物盒；回信的信纸收回信封
   原版：Swooshes, Swish, Short, Harsh, Dry 02
         https://www.epidemicsound.com/sound-effects/tracks/fc2ead45-3357-4bd3-9ed3-239aa6d94b71/
 
@@ -82,13 +84,37 @@ animal-3.mp3
   原版：Creatures, Small, Gizmo, Voice, Singing 05
         https://www.epidemicsound.com/sound-effects/tracks/1db07a30-15e3-4c50-97f1-fe79d4f9b094/
 
+treat-up.mp3
+  用途：从首页的桌上拿起一份甜点
+  来源：自己合成的（不是 Epidemic Sound）
+
+treat-down.mp3
+  用途：甜点或空杯子放回桌上
+  来源：自己合成的（不是 Epidemic Sound）
+
+munch.mp3
+  用途：小动物咬一口甜点（一份甜点咬三口）
+  来源：自己合成的（不是 Epidemic Sound）
+
+slurp.mp3
+  用途：小动物用吸管喝奶昔
+  来源：自己合成的（不是 Epidemic Sound）
+
+yum.mp3
+  用途：吃完以后开心地“嗯嗯”，同时冒出爱心
+  来源：自己合成的（不是 Epidemic Sound）
+
+all-fed.mp3
+  用途：七只动物都吃过了，一起跳起来（音乐和跳的节奏是对好的）
+  来源：自己合成的（不是 Epidemic Sound）
+
 envelope-hover.mp3
-  用途：鼠标移到首页的粉色信封上
+  用途：鼠标移到首页的粉色信封上；鼠标移到结尾小鸟送来的信封上
   原版：Vegetation, Tree, Twig, Snap From Branch
         https://www.epidemicsound.com/sound-effects/tracks/837d8000-1112-4c81-b551-28518525233e/
 
 envelope-page-hover.mp3
-  用途：粉色信封那一页：鼠标移到信封上
+  用途：粉色信封那一页：鼠标移到信封上；信里的礼物一个个出现；结尾的动物从纸边探出头
   原版：Cartoon, Pop, Pull Out, Release, Plop
         https://www.epidemicsound.com/sound-effects/tracks/7d87eb08-8097-4abc-ac2a-c6d6b1c1d4c6/
 
@@ -102,13 +128,29 @@ envelope-click-3.mp3
   原版：Paper, Handle, Paper Sheet, Thick, Hand Rub, Flatten, Slow Long Stroke, Single 02
         https://www.epidemicsound.com/sound-effects/tracks/1279343d-ad1b-4296-b38d-df6977071706/
 
+wish-blow.mp3
+  用途：按住信里的蛋糕吹气
+  来源：自己合成的（不是 Epidemic Sound）
+
+candle-out.mp3
+  用途：一根蜡烛熄灭
+  来源：自己合成的（不是 Epidemic Sound）
+
 cake-wish.mp3
-  用途：信里的蛋糕第一次点击（吹灭蜡烛，出现星星和礼物）
+  用途：信里的三根蜡烛全部熄灭（许愿星飞起来，接着出现礼物）
   原版：Magic, Shimmer, Spell, Transform, Shimmer, Positive, Cure, Healing, Video Game, JRPG 05
         https://www.epidemicsound.com/sound-effects/tracks/b56a15a8-d517-4ba1-a941-3b5be120f87d/
 
+present-open.mp3
+  用途：打开一个礼物盒
+  来源：自己合成的（不是 Epidemic Sound）
+
+present-jack.mp3
+  用途：黄色礼物盒里弹出小浣熊
+  来源：自己合成的（不是 Epidemic Sound）
+
 page-turn.mp3
-  用途：点击信里的向下箭头，翻到下一页
+  用途：点击信里的向下箭头，翻到下一页；从信封里拿出回信的信纸
   原版：Objects, Book, Diary, Small, Page Turn
         https://www.epidemicsound.com/sound-effects/tracks/bc53ff40-85ca-4a1e-82f1-0bca0a91e6bf/
 
@@ -119,13 +161,37 @@ voice-01.mp3 到 voice-11.mp3
         art-src/epidemic/voices，MP3 文件名以 01- 到 11- 开头，运行 python3 tools/sound/voices.py，再重新打包）
 
 writing.mp3
-  用途：信里每出现一行新文字（同时有一支羽毛笔在写）
+  用途：信里每出现一行新文字（同时有一支羽毛笔在写）；朋友写回信的时候
   来源：自己合成的写字声（不是 Epidemic Sound）
 
 finale-cheer.mp3
-  用途：结尾动画出现（欢呼）
+  用途：结尾动画出现（欢呼）；动物合唱结束后再欢呼一次
   原版：Crowds, Children, Group, Uk, Aged 03 To 8, Shout Happy Birthday 01
         https://www.epidemicsound.com/sound-effects/tracks/d356578d-4c00-435d-8774-d449e8853440/
+
+choir.mp3
+  用途：结尾的动物合唱《Happy Birthday to You》（曲子早已没有版权，谁都可以用）
+  来源：自己合成的歌声（不是 Epidemic Sound，也不是真人录音）
+
+choir-notes.mp3
+  用途：点击结尾的一只动物，它单独唱一个音（七只动物的七个音排在一个文件里）
+  来源：自己合成的歌声（不是 Epidemic Sound）
+
+chirp.mp3
+  用途：结尾的小鸟送来信封，叫几声
+  来源：自己合成的（不是 Epidemic Sound）
+
+stamp.mp3
+  用途：回信上换一张邮票；小鸟的信封落下
+  来源：自己合成的（不是 Epidemic Sound）
+
+postmark.mp3
+  用途：回信写完，盖上邮戳
+  来源：自己合成的（不是 Epidemic Sound）
+
+letter-done.mp3
+  用途：回信变成了图片，可以保存
+  来源：自己合成的（不是 Epidemic Sound）
 
 finale-orchestra.mp3
   用途：结尾动画出现（乐队）
