@@ -1,0 +1,3 @@
+# A private birthday card: please don't crawl or index it.
+User-agent: *
+Disallow: /
