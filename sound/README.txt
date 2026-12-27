@@ -2,7 +2,7 @@
 ==============
 
 音效和音乐都是 Epidemic Sound 的原版：2026-12-26 用你的账号（Creator 订阅）下载，只剪掉了开头的静音、调好了音量。
-例外：写字声、喂小动物、吹蜡烛、拆礼物、动物合唱和回信的声音都是自己合成的，没有版权问题。朗读的女声是 Epidemic Sound 的 AI 配音（声音 “Erica”），也是用你的账号生成的。
+例外：写字声、首页牌子的字母、喂小动物、吹蜡烛、拆礼物、动物合唱和回信的声音都是自己合成的，没有版权问题。朗读的女声是 Epidemic Sound 的 AI 配音（声音 “Erica”），也是用你的账号生成的。
 请把它们只用在这张贺卡里，不要单独转发这些文件。
 如果要把贺卡放到网上，请在订阅有效时发布：Epidemic Sound 规定，订阅期间发布的内容以后取消订阅也可以继续用。
 AI 配音能不能用在网页贺卡里，官方说明里没有写清楚：发布之前请先问一下 Epidemic Sound 的客服。
@@ -16,7 +16,9 @@ AI 配音能不能用在网页贺卡里，官方说明里没有写清楚：发�
 
 小提醒
 - 开头有静音的话，点击以后会觉得慢半拍：先把它剪掉。
-- 两首音乐的文件本身已经调轻（iPhone 不让网页调音量）。买来的音乐一般响得多，要先调轻大约 7 分贝。
+- 两首音乐和森林声的文件本身已经调轻（iPhone 不让网页调音量）。买来的音乐一般响得多，要先调轻大约 7 分贝。
+- 觉得鸟叫太响或太轻：用音频软件把 bgm-forest.mp3 调轻或调响就行，不影响音乐。
+- 牌子的字母落地、小鸟把字母放回去，都是跟着 sign-letters.mp3 的时间走的：换成别的声音，动作和声音就对不上了。
 - 动物合唱的嘴型和跳动的字母是跟着 choir.mp3 的节奏走的：换成别的录音，嘴型就对不上了。
 - munch.mp3 要短（大约 0.3 秒），一份甜点会连着响三次；slurp.mp3 大约 1.2 秒，和喝奶昔的动画一样长。
 - 音效的音量在源代码 src/lib/sound.ts 的 VOLUME 里，每个声音有一个 0 到 1 的数字（改完要重新打包）。
@@ -29,6 +31,16 @@ bgm.mp3
         https://www.epidemicsound.com/music/tracks/6552b240-f3ed-44a1-ac9e-e7e4bce11be3/
   你想要的：Happy Birthday (Forest Edit)，COFFEE MUSIC MODE（专辑 Winter Forest Cafe BGM，2021）
         https://www.youtube.com/watch?v=n5gAPCm49TY
+
+bgm-forest.mp3
+  用途：首页的森林声（鸟叫），和背景音乐一起循环播放，比音乐轻
+  原版：Ambience, Forest, Winter Forest, Birds Singing
+        https://www.epidemicsound.com/sound-effects/tracks/789fe3e7-c23b-4359-9537-b7b2f8542c30/
+  改动：剪成首尾相接的循环，去掉了一声动物的低吼
+
+sign-letters.mp3
+  用途：点击首页的 “Happy Birthday” 牌子：字母掉下来，小鸟按《生日快乐歌》的前两句把它们放回去
+  来源：自己合成的（不是 Epidemic Sound；这首歌的曲子早已没有版权）
 
 bgm-memories.mp3
   用途：第二段音乐：信的最后两行字写完后开始，循环到结尾；点回首页时停止
